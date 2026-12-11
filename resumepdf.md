@@ -10,7 +10,7 @@ title: Resume
 
 Deputy Sheriff | Emergency Management Student | U.S. Navy Veteran
 
-[Download PDF Resume](resume.pdf)
+[Download PDF Resume](resumepdf.pdf)
 
 ## Professional Summary
 
